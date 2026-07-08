@@ -1,0 +1,7 @@
+﻿git : fatal: not a git repository (or any of the parent directories): .git
+Au caractère C:\Users\dell\AppData\Local\Temp\ps-script-10122f78-c15b-45e0-beb6-17eafa5b2019.ps1:7 : 97
++ ... RCE\git-status-output.txt" -Encoding utf8; git remote -v 2>&1 | Out-F ...
++                                                ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: not a gi...ectories): .git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kolisa Commerce — Gestion de boutique pour la RDC</title>
+  <meta name="description" content="Application mobile pour gérer votre stock, ventes et bénéfices. Conçue pour les commerçants en RDC. Suivi à distance, export PDF et Excel.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo"></div>
+      <div class="loader-bar">
+        <div class="loader-progress"></div>
+      </div>
+      <p class="loader-text">Kolisa Commerce</p>
+    </div>
+  </div>
+
+  <!-- Cursor follower (desktop) -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="header" id="header">
+    <div class="header-bg parallax-layer" data-speed="0.3"></div>
+    <nav class="nav">
+      <a href="#" class="logo" data-cursor-hover>
+        <span class="logo-icon"></span>
+        <span class="logo-text">Kolisa Commerce</span>
+      </a>
+    </nav>
+    <div class="hero">
+      <h1 class="hero-title">
+        <span class="title-line"><span class="word">Gérez</span> <span class="word">votre</span></span>
+        <span class="title-line title-accent"><span class="word">boutique</span></span>
+        <span class="title-line"><span class="word">simplement</span></span>
+      </h1>
+      <p class="hero-sub reveal-text">Application mobile pour les commerçants en RDC. Stock, ventes, bénéfices — tout en un. Fonctionne hors ligne.</p>
+      <div class="hero-cta">
+        <a href="demo.html" class="cta cta-secondary" data-cursor-hover>
+          <span>Essayer la démo</span>
+          <span class="cta-arrow">→</span>
+        </a>
+        <a href="#download" class="cta cta-primary" data-cursor-hover>
+          <span>Télécharger sur Android</span>
+          <span class="cta-arrow">→</span>
+        </a>
+      </div>
+      <p class="hero-note">Version Android disponible · Bientôt sur iOS</p>
+    </div>
+    <div class="scroll-indicator">
+      <span>Découvrir</span>
+      <div class="scroll-mouse"></div>
+    </div>
+  </header>
+
+  <!-- Scrollytelling: Narrative section -->
+  <section class="narrative" id="narrative">
+    <div class="narrative-content">
+      <div class="narrative-block" data-scroll-block>
+        <h2>Pour les commerçants<br><span class="gradient-text">qui comptent</span></h2>
+        <p>Une application pensée pour le terrain. Gestion de stock, suivi des ventes et calcul automatique des bénéfices — même sans connexion.</p>
+      </div>
+      <div class="narrative-block" data-scroll-block>
+        <div class="stat-row">
+          <div class="stat"><span class="stat-num" data-count="100">0</span><span class="stat-label">% hors ligne</span></div>
+          <div class="stat"><span class="stat-num" data-count="6">0</span><span class="stat-label">fonctionnalités clés</span></div>
+          <div class="stat"><span class="stat-num" data-count="1">0</span><span class="stat-label">objectif : vous simplifier la vie</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horizontal scroll features -->
+  <section class="horizontal-section" id="features">
+    <div class="horizontal-track">
+      <div class="horizontal-panel">
+        <h2 class="section-title">Fonctionnalités</h2>
+      </div>
+      <div class="feature-card" data-feature-card>
+        <div class="feature-icon-wrap">
+          <span class="feature-icon">📦</span>
+        </div>
+        <h3>Stock</h3>
+        <p>Gérez vos produits, prix d'achat et de vente. Alertes de stock bas et dates de péremption.</p>
+      </div>
+      <div class="feature-card" data-feature-card>
+        <div class="feature-icon-wrap">
+          <span class="feature-icon">💰</span>
+        </div>
+        <h3>Ventes</h3>
+        <p>Enregistrez vos ventes rapidement. Suivi des ventes à crédit. Interface intuitive.</p>
+      </div>
+      <div class="feature-card" data-feature-card>
+        <div class="feature-icon-wrap">
+          <span class="feature-icon">📈</span>
+        </div>
+        <h3>Bénéfices</h3>
+        <p>Revenu, bénéfice et marge par jour, semaine, mois ou année. Tout en un coup d'œil.</p>
+      </div>
+      <div class="feature-card" data-feature-card>
+        <div class="feature-icon-wrap">
+          <span class="feature-icon">🔔</span>
+        </div>
+        <h3>Alertes</h3>
+        <p>Notifications de stock faible et produits proches de la péremption.</p>
+      </div>
+      <div class="feature-card" data-feature-card>
+        <div class="feature-icon-wrap">
+          <span class="feature-icon">📄</span>
+        </div>
+        <h3>Suivi à distance</h3>
+        <p>Export PDF et Excel pour consulter vos données où que vous soyez.</p>
+      </div>
+      <div class="feature-card" data-feature-card>
+        <div class="feature-icon-wrap">
+          <span class="feature-icon">🔒</span>
+        </div>
+        <h3>Sécurisé</h3>
+        <p>Authentification sécurisée. Vos données restent sur votre appareil.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download CTA -->
+  <section id="download" class="download">
+    <div class="download-bg parallax-layer" data-speed="0.2"></div>
+    <div class="download-content">
+      <h2 class="download-title">Télécharger l'application</h2>
+      <p class="download-desc">Disponible gratuitement sur Android. Installez et gérez votre boutique dès aujourd'hui.</p>
+      <a href="https://expo.dev/artifacts/eas/iz1Vv9yTs61zxMsFVPwsuA.apk" class="download-btn" data-cursor-hover download>
+        <span class="download-btn-text">Télécharger Kolisa Commerce</span>
+        <span class="download-btn-badge">APK</span>
+      </a>
+      <a href="demo.html" class="download-demo-link">Ou essayer la démo en ligne →</a>
+      <p class="download-note">Compatible Android 6.0+</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Application créée par <strong><a href="https://mes-jeuxp.vercel.app/" target="_blank" rel="noopener noreferrer">Ruth Pumu</a></strong></p>
+    <p class="footer-copy">Kolisa Commerce — Gestion de boutique pour la RDC</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

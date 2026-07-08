@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kolisa Commerce — Démo interactive</title>
+  <meta name="description" content="Essayez Kolisa Commerce en ligne. Démo interactive de la gestion de boutique pour la RDC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <div class="demo-wrap">
+    <header class="demo-header">
+      <a href="index.html" class="back-link">← Retour à l'accueil</a>
+      <h1>Démo interactive</h1>
+      <p>Explorez Kolisa Commerce dans le navigateur. Données fictives.</p>
+    </header>
+
+    <div class="phone-frame">
+      <div class="phone-notch"></div>
+      <div class="phone-screen">
+        <div class="app-header">
+          <span class="app-title" data-tab-title>Vente</span>
+          <span class="app-subtitle" data-tab-subtitle>Enregistrez vos ventes en quelques secondes</span>
+        </div>
+
+        <div class="app-content" id="appContent">
+          <!-- Tab: Vente -->
+          <section class="tab-panel active" data-tab="vente">
+            <div class="vente-header">
+              <p class="welcome">Bienvenue,</p>
+              <p class="user-name">Commerçant démo</p>
+            </div>
+            <p class="section-label">Vente rapide</p>
+            <div class="produits-grid" id="produitsGrid"></div>
+            <div class="vente-panel" id="ventePanel">
+              <p class="panel-nom" id="panelNom">—</p>
+              <div class="panel-row">
+                <label>Quantité</label>
+                <input type="number" id="panelQte" value="1" min="1">
+              </div>
+              <div class="panel-row checkbox-row">
+                <label>Vente à crédit</label>
+                <div class="checkbox" id="panelCredit"></div>
+              </div>
+              <div class="panel-actions">
+                <button class="btn-cancel" id="btnCancel">Annuler</button>
+                <button class="btn-ok" id="btnValider">Valider</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Tab: Stock -->
+          <section class="tab-panel" data-tab="stock">
+            <div class="stock-list" id="stockList"></div>
+          </section>
+
+          <!-- Tab: Bénéfices -->
+          <section class="tab-panel" data-tab="benefices">
+            <div class="periode-row">
+              <button class="periode-chip active" data-periode="jour">Aujourd'hui</button>
+              <button class="periode-chip" data-periode="semaine">Semaine</button>
+              <button class="periode-chip" data-periode="mois">Mois</button>
+              <button class="periode-chip" data-periode="annee">Année</button>
+            </div>
+            <div class="stats-cards">
+              <div class="stat-card"><span class="stat-label">Revenu</span><span class="stat-value" id="statRevenu">0 FC</span></div>
+              <div class="stat-card"><span class="stat-label">Bénéfice</span><span class="stat-value accent" id="statBenefice">0 FC</span></div>
+              <div class="stat-card"><span class="stat-label">Marge</span><span class="stat-value" id="statMarge">0 %</span></div>
+              <div class="stat-card"><span class="stat-label">Nb ventes</span><span class="stat-value" id="statNbVentes">0</span></div>
+            </div>
+            <div class="distance-card">
+              <h3>Suivi à distance</h3>
+              <p>Export PDF et Excel pour consulter vos données où que vous soyez.</p>
+            </div>
+            <div class="section-title">Bénéfice par produit</div>
+            <div class="benef-table" id="benefTable"></div>
+          </section>
+
+          <!-- Tab: Alertes -->
+          <section class="tab-panel" data-tab="alertes">
+            <div class="alertes-content" id="alertesContent"></div>
+          </section>
+
+          <!-- Tab: Compte -->
+          <section class="tab-panel" data-tab="compte">
+            <div class="compte-card">
+              <span class="card-label">Mode démo</span>
+              <span class="card-value">demo@kolisa.cd</span>
+              <p class="card-note">Connectez-vous dans l'app pour sauvegarder vos données.</p>
+            </div>
+            <p class="compte-info">Application créée par <strong><a href="https://mes-jeuxp.vercel.app/" target="_blank" rel="noopener noreferrer">Ruth Pumu</a></strong>. Fonctionne hors ligne.</p>
+          </section>
+        </div>
+
+        <nav class="tab-bar">
+          <button class="tab-btn active" data-tab="vente" title="Vente">🛒 Vente</button>
+          <button class="tab-btn" data-tab="stock" title="Stock">📦 Stock</button>
+          <button class="tab-btn" data-tab="benefices" title="Bénéfices">📈 Bénéfices</button>
+          <button class="tab-btn" data-tab="alertes" title="Alertes">🔔 Alertes</button>
+          <button class="tab-btn" data-tab="compte" title="Compte">👤 Compte</button>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <script src="demo.js"></script>
+</body>
+</html>
